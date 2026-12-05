@@ -1,0 +1,1 @@
+This was a Project from IB Y2 for a science paperwriting competition between me and 2 other friends finally uploaded on Github. We tried to run CNN to detect pulsars from data provided by NASA satelights. To run, download the data here or an updated version from the actual source.
